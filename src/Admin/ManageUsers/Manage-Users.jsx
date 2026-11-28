@@ -25,7 +25,7 @@
 //   People as PeopleIcon 
 // } from "@mui/icons-material";
 // import { useAuth } from "../../Hooks/useAuth";
-// import { useUsers } from "../../Hooks/UseUsers";
+// import { useUsers } from "../../Hooks/useUsers";
 // import { useState } from "react";
 // import { FallingLeaves } from "falling-leaves/react";
 
@@ -203,7 +203,7 @@ import {
   People as PeopleIcon,
 } from "@mui/icons-material";
 import { useAuth } from "../../Hooks/useAuth";
-import { useUsers } from "../../Hooks/UseUsers";
+import { useUsers } from "../../Hooks/useUsers";
 import { useState } from "react";
 import { FallingLeaves } from "falling-leaves/react";
 
