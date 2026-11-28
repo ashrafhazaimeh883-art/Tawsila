@@ -1,0 +1,46 @@
+import{AppBar, Box,  Button,  Toolbar, Typography} from "@mui/material"
+import { useNavigate } from "react-router-dom"
+import RouteRoundedIcon from '@mui/icons-material/RouteRounded';
+// import DriveEtaSharpIcon from '@mui/icons-material/DriveEtaSharp';
+
+export default function Header(){
+   const navegate=useNavigate()
+        return<>
+        <AppBar position="sticky">
+            <Toolbar sx={{display:"flex", justifyContent:"space-between", bgcolor:"White", direction:"ltr"}}>
+                <Typography sx={{color:"DarkBlue", fontSize:19}} onClick={() => navegate("/")}> <RouteRoundedIcon fontSize="small"/>Tawsila</Typography>
+                <Box sx={{display:"flex", gap:3, flexWrap:"wrap", justifyContent:"center"}}>
+                    <Button onClick={() => navegate("/create-trip")}>Create a trip</Button>
+                    <Button onClick={() => navegate("/find-trip")}>Search for a trip</Button>
+                    <Button onClick={() => navegate("/Contact")}>Contact</Button>
+                    
+                </Box>
+                <Box sx={{display:"flex", flexWrap:"wrap" }}>
+                <Button sx={{color:"DarkGreen", fontSize:"17px"}} onClick={()=> navegate("/login")}>Login</Button>
+                <Button sx={{bgcolor:"DarkBlue", borderRadius:"13px", fontSize:"17px"}} onClick={() => navegate("/Register")}>Register</Button>
+                    
+                </Box>
+
+            </Toolbar>
+        </AppBar>
+     {/* const navegate=useNavigate()
+    <AppBar position="sticky" sx={{backgroundColor:"SeaGreen"}}>
+        <Toolbar sx={{ justifyContent:"space-around", p:3}}>
+            <Typography variant="h4" sx={{fontSize:35}}><DriveEtaSharpIcon />Tawsila</Typography>
+       
+       <Box sx={{display:"flex", flexDirection:"row", gap:3,  flexWrap:"wrap" }}>
+        <IconButton onClick={() => navegate("/")}>Home</IconButton>
+        <IconButton onClick={() => navegate("/admin/dashboard")}>AdminDashboard</IconButton>
+        
+        <IconButton onClick={() => navegate("/Register")}>Regiester</IconButton>
+        <IconButton onClick={() => navegate("/Login")}>Login</IconButton>
+        <IconButton onClick={() => navegate("/Contact")}>Contact</IconButton>
+        
+        
+         
+        
+       </Box>
+        </Toolbar>
+    </AppBar> */}
+    </>
+}
