@@ -13,6 +13,7 @@ export default function Header(){
                     <Button onClick={() => navegate("/create-trip")}>Create a trip</Button>
                     <Button onClick={() => navegate("/find-trip")}>Search for a trip</Button>
                     <Button onClick={() => navegate("/Contact")}>Contact</Button>
+                    <Button onClick={() => navegate("/admin")}>AdminDashboard</Button>
                     
                 </Box>
                 <Box sx={{display:"flex", flexWrap:"wrap" }}>
