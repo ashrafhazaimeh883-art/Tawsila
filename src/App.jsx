@@ -12,7 +12,8 @@ import Contact from"./contact/Contact"
 import ManageMessages from "./Admin/ManageMessages/ManageMessages"
 import AdminLayout from "./Admin/AdminLayout"
 import AdminDashboard from "./Admin/AdminDashboard"
-   function App() {
+import DisplayTrips from "./Admin/ManageTrips/displayTrips"
+    function App() {
  
   return (
     <>
@@ -33,8 +34,10 @@ import AdminDashboard from "./Admin/AdminDashboard"
         <Route path="ManageUsers" element={<ManageUsers />}/>
         <Route path="dashboard" element={<AdminDashboard />}/>
         <Route path="ManageMessages" element={<ManageMessages />}/>
-      </Route>
-        
+        <Route path="ManageTrips" element={<DisplayTrips />}/>
+        </Route> 
+              
+
       
       
       

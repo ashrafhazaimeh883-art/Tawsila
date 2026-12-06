@@ -10,6 +10,7 @@
 
 import { Box, Typography, Paper, Button, Stack } from "@mui/material";
 import { useNavigate } from "react-router-dom";
+import { FallingLeaves } from "falling-leaves/react";
 
 export default function AdminDashboard() {
   const navigate = useNavigate();
@@ -25,7 +26,8 @@ export default function AdminDashboard() {
     { label: "الرسائل الواردة", value: messagesCount, path: "/admin/messages" },
   ];
 
-  return (
+  return <>
+   <FallingLeaves fullScreen shapes={["maple"]} />
     <Box dir="rtl" sx={{ p: { xs: 2, md: 3 } }}>
       <Typography variant="h5" sx={{ fontWeight: 700, mb: 0.5 }}>
         لوحة تحكم الأدمن
@@ -41,13 +43,15 @@ export default function AdminDashboard() {
           gridTemplateColumns: { xs: "1fr", sm: "repeat(3, 1fr)" },
           gap: 2.5,
           mb: 4,
-        }}
-      >
+          }}>    
+
         {stats.map((item) => (
           <Paper
             key={item.label}
             elevation={0}
             sx={{
+              bgcolor:"Orchid",
+              color:"MintCream",
               p: 2.5,
               borderRadius: 2.5,
               border: "1px solid #e2e8f0",
@@ -55,9 +59,9 @@ export default function AdminDashboard() {
               flexDirection: "column",
               justifyContent: "space-between",
               gap: 1.5,
-            }}
-          >
-            <Typography variant="body2" color="text.secondary">
+            }}>
+          
+            <Typography  variant="body2" color="text.secondary">
               {item.label}
             </Typography>
             <Typography variant="h4" sx={{ fontWeight: 700, color: "#0f172a" }}>
@@ -67,8 +71,8 @@ export default function AdminDashboard() {
               size="small"
               variant="text"
               onClick={() => navigate(item.path)}
-              sx={{ alignSelf: "flex-start", px: 0 }}
-            >
+              sx={{ alignSelf: "flex-start", px: 0 }} >
+           
               عرض التفاصيل ←
             </Button>
           </Paper>
@@ -81,27 +85,39 @@ export default function AdminDashboard() {
           p: 2.5,
           borderRadius: 2.5,
           border: "1px solid #e2e8f0",
-        }}
-      >
+          bgcolor:"MediumSpringGreen"
+        }}>
+      
         <Typography variant="subtitle1" sx={{ fontWeight: 700, mb: 1.5 }}>
           إجراءات سريعة
         </Typography>
-        <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
+        <Stack direction={{ xs: "column", sm: "row"  }} spacing={1.5}>
           <Button
             variant="contained"
             disableElevation
             onClick={() => navigate("/admin/ManageUsers")}
-          >
+            sx={{ bgcolor:"OrangeRed","&:hover":{
+              bgcolor:"MidnightBlue",
+              color:"White",
+              transform:"scale(1.09)"
+            }}}>
+          
             إدارة المستخدمين
           </Button>
           <Button
-            variant="outlined"
+            variant="contained"
             onClick={() => navigate("/admin/ManageMessages")}
-          >
+            sx={{"&:hover":{
+              bgcolor:"MidnightBlue",
+              color:"White",
+               transform:"scale(1.09)"
+
+            }}}>
+          
             مراجعة الرسائل
           </Button>
         </Stack>
       </Paper>
     </Box>
-  );
+  </>
 }

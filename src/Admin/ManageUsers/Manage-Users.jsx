@@ -178,23 +178,8 @@
 //     </Box>
 //   );
 // }
-import {
-  Box,
-  Button,
-  FormControl,
-  InputLabel,
-  MenuItem,
-  Select,
-  Table,
-  TableBody,
-  TableCell,
-  TableContainer,
-  TableHead,
-  TableRow,
-  Typography,
-  Paper,
-  Chip,
-} from "@mui/material";
+import { Box, Button,FormControl,InputLabel,MenuItem,Select,Table,TableBody,TableCell,TableContainer,TableHead,TableRow, Typography,Paper,Chip,} 
+from "@mui/material";
 import {
   Edit as EditIcon,
   Save as SaveIcon,
@@ -248,8 +233,8 @@ export default function ManageUsers() {
             fontWeight: 600,
             color: "Gold",
             fontSize: { xs: "1.5rem", sm: "2.125rem" },
-          }}
-        >
+          }}>
+        
           Manage Users
         </Typography>
       </Box>
@@ -262,8 +247,8 @@ export default function ManageUsers() {
           borderRadius: 2,
           overflowX: "auto",
           maxWidth: "100%",
-        }}
-      >
+        }} >
+     
         <Table sx={{ minWidth: { xs: 520, sm: 650 } }}>
           <TableHead sx={{ bgcolor: "#f1f3f5" }}>
             <TableRow>

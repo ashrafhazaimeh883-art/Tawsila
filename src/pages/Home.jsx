@@ -1,77 +1,5 @@
-// import {   Box, Button,  Grid,  Paper, TextField, Typography,  } from "@mui/material";
-// import Header from "../components/layout/Header";
-// // import Footer from "../components/layout/Footer";
 
-// import { useNavigate } from "react-router-dom";
-//  import Footer from "../components/layout/Footer";
-//  export default function Home(){ 
-//     const navigate=useNavigate()
-//      return<>
-//     <Header />
-//     <Box sx={{ display:"flex",flexDirection:"column" ,alignItems:"center", justifyContent:"center" ,bgcolor:"White"}}>
-//         <Typography variant="body2" sx={{bgcolor:"SlateBlue", color:"DarkBlue", width:"30%", borderRadius:"30px" , marginTop:"10px"}}>Carpooling for university students</Typography>
-//         <Typography>Your ride to campus sharde. </Typography>
-//         <Typography>Fill empty seats, cut daily transport costs, and travel with students</Typography>
-//         <Box>
-//             <Paper elevation={4} sx={{borderRadius:"14px", display:"flex", flexWrap:"wrap", justifyContent:"center"}}>
-//             <TextField  label="Area" placeholder="Where from?" />
-//             <TextField label="University" placeholder="Which campus?" />
-//             <TextField  label="Time" placeholder="Class starts at?" />
-//             <Button  sx={{bgcolor:"Darkorange",borderRadius:"10px"}}>Search</Button>
-
-//             </Paper>
-//         </Box>
-
-//     </Box>
-//     <Box sx={{bgcolor:"White" ,paddingBottom:"2px"}}>
-//         <Typography variant="h5">What do you want to do?</Typography>
-//         <Typography variant="h5">Pick one to get Started.</Typography>
-//        <Grid container spacing={2}>
-//         <Grid size={6}>
-//             <Box>
-//                 <Box component={"img"} sx={{width:"70%"}} src="../../Search Image.jpeg"/>
-//                  <Typography sx={{color:"DarkGreen",fontSize:"20px"}}>Have empty seats? Share your ride and split 
-//                     the cost.
-//                 </Typography>
-//                 <Button  variant="contained" sx={{color:"MidnightBlue",bgcolor:"DarkCyan" ,"&:hover":{
-//                     bgcolor: "Teal",
-//                      color: "White",
-//                     transform:"scale(1.08)"
-                      
-//                 }}} onClick={() => navigate("/find-trip")}>Search for Ride</Button>
-
-                
-//             </Box>
-    
-//         </Grid>
-//         <Grid size={6}>
-//             <Box>
-//                  <Box component={"img"} sx={{width:"83%"}} src="../../Tawsila.jpeg"/>
-//                  <Typography sx={{color:"DarkGreen",fontSize:"20px"}}>Have empty seats? Share your ride and split 
-//                     the cost.
-//                 </Typography>
-//                 <Button  variant="contained" sx={{color:"MidnightBlue",bgcolor:"DarkCyan" ,"&:hover":{
-//                     bgcolor: "Teal",
-//                      color: "White",
-//                     transform:"scale(1.08)"
-                      
-//                 }}} onClick={() => navigate("/create-trip")}>Create a trip</Button>
-//             </Box>
-//          </Grid>
-       
- 
-//       </Grid>
-        
-//     </Box>
-  
-
-    
-//     <Footer /> 
-    
-//     </>
-
-// }
-import { Box, Button, Container, Grid, Paper, TextField, Typography } from "@mui/material";
+import { Box, Button, Container, Grid, Paper, TextField, Typography,Chip } from "@mui/material";
 import Header from "../components/layout/Header";
 import Footer from "../components/layout/Footer";
 import { useNavigate } from "react-router-dom";
@@ -240,6 +168,11 @@ export default function Home() {
                 >
                   Looking for a ride? Find students heading to your campus and save money.
                 </Typography>
+                <Box sx={{ display: "flex", gap: 1, justifyContent: "center", flexWrap: "wrap", mb: 2, }}>
+                 <Chip sx={{bgcolor:"PaleVioletRed", color:"OldLace" ,"&:hover":{bgcolor:"Navy"}}} label="Students only" size="small" />
+                 <Chip sx={{bgcolor:"Orange", color:"OldLace","&:hover":{bgcolor:"Navy"}}} label="Live seats" size="small" />
+                 <Chip  sx={{bgcolor:"OrangeRed", color:"OldLace","&:hover":{bgcolor:"Navy"}}} label="Low price" size="small" />
+                </Box>
                 <Button
                   variant="contained"
                   fullWidth
@@ -249,12 +182,12 @@ export default function Home() {
                     bgcolor: "DarkCyan",
                     transition: "all 0.2s ease",
                     "&:hover": {
-                      bgcolor: "Teal",
+                      bgcolor: "Navy",
                       transform: "scale(1.04)",
                     },
                   }}
-                  onClick={() => navigate("/find-trip")}
-                >
+                  onClick={() => navigate("/find-trip")}>
+                
                   Search for Ride
                 </Button>
               </Paper>
@@ -273,8 +206,8 @@ export default function Home() {
                   alignItems: "center",
                   textAlign: "center",
                   justifyContent: "space-between",
-                 }}
-              >
+                 }} >
+             
                 <Box
                   component="img"
                   src="../../Tawsila.jpeg"
@@ -297,6 +230,11 @@ export default function Home() {
                 >
                   Have empty seats? Share your ride and split the cost.
                 </Typography>
+                 <Box sx={{ display: "flex", gap: 1, justifyContent: "center", flexWrap: "wrap", mb: 2, }}>
+                 <Chip sx={{bgcolor:"PaleVioletRed", color:"OldLace" ,"&:hover":{bgcolor:"Navy"}}} label="Students only" size="small" />
+                 <Chip sx={{bgcolor:"Orange", color:"OldLace","&:hover":{bgcolor:"Navy"}}} label="Live seats" size="small" />
+                 <Chip  sx={{bgcolor:"OrangeRed", color:"OldLace","&:hover":{bgcolor:"Navy"}}} label="Low price" size="small" />
+                </Box>
                 <Button
                   variant="contained"
                   fullWidth
@@ -306,12 +244,13 @@ export default function Home() {
                     bgcolor: "DarkCyan",
                     transition: "all 0.2s ease",
                     "&:hover": {
-                      bgcolor: "Teal",
+                      bgcolor: "Navy",
                       transform: "scale(1.04)",
+                    
                     },
                   }}
-                  onClick={() => navigate("/create-trip")}
-                >
+                  onClick={() => navigate("/create-trip")}>
+                
                   Create a trip
                 </Button>
               </Paper>
