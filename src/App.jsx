@@ -12,7 +12,7 @@ import Contact from"./contact/Contact"
 import ManageMessages from "./Admin/ManageMessages/ManageMessages"
 import AdminLayout from "./Admin/AdminLayout"
 import AdminDashboard from "./Admin/AdminDashboard"
-import DisplayTrips from "./Admin/ManageTrips/displayTrips"
+import DisplayTrips from "./Admin/ManageTrips/DisplayTrips"
     function App() {
  
   return (

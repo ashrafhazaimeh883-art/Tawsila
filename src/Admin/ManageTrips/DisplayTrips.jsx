@@ -1,11 +1,5 @@
-// import { Typography } from "@mui/material";
 
-// export default function DisplayTrips(){
-//     return<>
-//    <Typography>hi mane name is ashraf</Typography>
-//     </>
-// }
-import { useEffect, useState } from "react";
+import {   useState } from "react";
 import {
   Box,Button,Dialog,DialogActions, DialogContent,
   DialogTitle,Paper,Table,TableRow, TextField,Typography, 
@@ -21,10 +15,7 @@ export default function DisplayTrips() {
   const [tripToDelete, setTripToDelete] = useState(null);
 
   // تحميل الرحلات من localStorage
-  useEffect(() => {
-    const saved = JSON.parse(localStorage.getItem("trips")) || [];
-    setTrips(saved);
-  }, []);
+ 
 
   // نحفظ المصفوفة الجديدة بالـ state وبالـ localStorage
   const saveTrips = (newTrips) => {
