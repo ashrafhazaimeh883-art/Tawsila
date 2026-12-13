@@ -37,14 +37,12 @@
 // }
  import { Container, Grid, Card, CardContent, Typography, CardActions, Button, Rating } from "@mui/material";
 import { useMessgaes } from "../../Hooks/useMessages";
-import { FallingLeaves } from "falling-leaves/react";
-  export default function ManageMessages() {
+   export default function ManageMessages() {
     const { messages } = useMessgaes();
     return <>
   
         <Container maxWidth="lg" sx={{ py: 5 }}>
-             <FallingLeaves fullScreen shapes={["maple"]}/>
-            <Typography variant="h4" sx={{ mb: 3 }}>Manage Messages</Typography>
+             <Typography variant="h4" sx={{ mb: 3 }}>Manage Messages</Typography>
             {messages.length === 0 ? (
                 <Typography>No messages found.</Typography>
             ) : <Grid container spacing={3}>

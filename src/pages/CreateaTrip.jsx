@@ -1,37 +1,4 @@
-// import { Container, Typography,Box, TextField ,Button} from "@mui/material";
-// import Header from "../components/layout/Header";
 
-// export default function CreateaTrip(){
-//     return <>
-//     <Header />
-//      <Container sx={{ bgcolor: "White", marginTop:5 }}>
-//         <Typography sx={{color:"black"}} variant="h3">عرض رحلة جديدة</Typography>
-//         <Typography sx={{color:"black"}} variant="h5">املأ التفاصيل لمشاركة رحلتك</Typography>
-
-//         <Box sx={{display:"flex", flexDirection:"column", gap:2, padding:3}}>
-           
-//             <TextField  label="من اين تنطلق" placeholder="ادخل موقعك الحالي" fullWidth required/>
-//             <TextField  label="الى اين تتجه" placeholder="ادخل وجهتك" fullWidth required/>
-//             <Typography sx={{color:"black"}} variant="h5">تاريخ الرحلة</Typography>
-//             <Box sx={{display:"flex", gap:2, flexDirection:{xs:"column", sm:"row"}}}>
-//             <TextField type="" label="تاريخ الرحلة" placeholder="ادخل تاريخ الرحلة" fullWidth required/>
-//             <TextField type="" label="وقت الرحلة" placeholder="ادخل وقت الرحلة" fullWidth required/>
-//             </Box>
-//             <Typography sx={{color:"black"}} variant="h5">تفاصيل السيارة والمقاعد</Typography>
-//             <Box sx={{display:"flex", gap:2, flexDirection:{xs:"column", sm:"row"}}}>
-//             <TextField type="" label="نوع السيارة" placeholder="ادخل نوع السيارة" fullWidth required/>
-//             <TextField type="" label="عدد المقاعد المتاحة" placeholder="ادخل عدد المقاعد المتاحة" fullWidth required/>
-//             </Box>
-//             <TextField type="" label="سعر المقعد الواحد" placeholder="ادخل سعر المقعد الواحد" fullWidth required/>
-//             <TextField type="" label="ملاحظات اضافية" placeholder="ادخل ملاحظات اضافية" fullWidth multiline rows={4}/>
-//         </Box>
-//         <Box sx={{display:"flex", justifyContent:"center", marginTop:2}}>
-//         <Button style={{backgroundColor:"green", color:"white", padding:"10px 20px", borderRadius:"5px" ,width:"100%"}}>انشاء الرحلة</Button>
-//         </Box>
-
-//      </Container>
-//     </>
-// }
 import {
   Container,
   Typography,

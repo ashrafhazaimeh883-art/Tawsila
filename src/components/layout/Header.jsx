@@ -24,24 +24,6 @@ export default function Header(){
 
             </Toolbar>
         </AppBar>
-     {/* const navegate=useNavigate()
-    <AppBar position="sticky" sx={{backgroundColor:"SeaGreen"}}>
-        <Toolbar sx={{ justifyContent:"space-around", p:3}}>
-            <Typography variant="h4" sx={{fontSize:35}}><DriveEtaSharpIcon />Tawsila</Typography>
-       
-       <Box sx={{display:"flex", flexDirection:"row", gap:3,  flexWrap:"wrap" }}>
-        <IconButton onClick={() => navegate("/")}>Home</IconButton>
-        <IconButton onClick={() => navegate("/admin/dashboard")}>AdminDashboard</IconButton>
-        
-        <IconButton onClick={() => navegate("/Register")}>Regiester</IconButton>
-        <IconButton onClick={() => navegate("/Login")}>Login</IconButton>
-        <IconButton onClick={() => navegate("/Contact")}>Contact</IconButton>
-        
-        
-         
-        
-       </Box>
-        </Toolbar>
-    </AppBar> */}
+   
     </>
 }

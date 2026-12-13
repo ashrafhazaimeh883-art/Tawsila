@@ -1,22 +1,12 @@
-// import {  Typography } from "@mui/material";
- 
-// export default function AdminDashboard(){
-    
-//     return<>
-//         <Typography variant="h4">Admin Dashboard</Typography>
-//         </>
-    
-// }
+
 
 import { Box, Typography, Paper, Button, Stack } from "@mui/material";
 import { useNavigate } from "react-router-dom";
-import { FallingLeaves } from "falling-leaves/react";
-
+ 
 export default function AdminDashboard() {
   const navigate = useNavigate();
 
-  // أمثلة أرقام مبدئية؛ اربطها ببياناتك الحقيقية من localStorage أو الـ hooks
-  const tripsCount = JSON.parse(localStorage.getItem("trips"))?.length || 0;
+   const tripsCount = JSON.parse(localStorage.getItem("trips"))?.length || 0;
   const messagesCount = JSON.parse(localStorage.getItem("messages"))?.length || 0;
   const usersCount = JSON.parse(localStorage.getItem("users"))?.length || 0;
 
@@ -27,16 +17,15 @@ export default function AdminDashboard() {
   ];
 
   return <>
-   <FallingLeaves fullScreen shapes={["maple"]} />
-    <Box dir="rtl" sx={{ p: { xs: 2, md: 3 } }}>
+     <Box dir="rtl"  sx={{ p: { xs: 2, md: 3 } ,height:"100%",bgcolor:""}}>
       <Typography variant="h5" sx={{ fontWeight: 700, mb: 0.5 }}>
-        لوحة تحكم الأدمن
+       Admin Panel Control Unit
       </Typography>
       <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
         ملخص سريع لحالة المنصة والوصول المباشر لأقسام الإدارة
       </Typography>
 
-      {/* بطاقات الإحصائيات */}
+       
       <Box
         sx={{
           display: "grid",
@@ -50,7 +39,7 @@ export default function AdminDashboard() {
             key={item.label}
             elevation={0}
             sx={{
-              bgcolor:"Orchid",
+              bgcolor:"CadetBlue",
               color:"MintCream",
               p: 2.5,
               borderRadius: 2.5,

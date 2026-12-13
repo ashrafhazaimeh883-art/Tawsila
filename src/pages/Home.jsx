@@ -169,9 +169,9 @@ export default function Home() {
                   Looking for a ride? Find students heading to your campus and save money.
                 </Typography>
                 <Box sx={{ display: "flex", gap: 1, justifyContent: "center", flexWrap: "wrap", mb: 2, }}>
-                 <Chip sx={{bgcolor:"PaleVioletRed", color:"OldLace" ,"&:hover":{bgcolor:"Navy"}}} label="Students only" size="small" />
-                 <Chip sx={{bgcolor:"Orange", color:"OldLace","&:hover":{bgcolor:"Navy"}}} label="Live seats" size="small" />
-                 <Chip  sx={{bgcolor:"OrangeRed", color:"OldLace","&:hover":{bgcolor:"Navy"}}} label="Low price" size="small" />
+                 <Chip sx={{bgcolor:"DarkBlue", color:"OldLace" ,"&:hover":{bgcolor:"CadetBlue"}}} label="Students only" size="small" />
+                 <Chip sx={{bgcolor:"DarkBlue", color:"OldLace","&:hover":{bgcolor:"CadetBlue"}}} label="Live seats" size="small" />
+                 <Chip  sx={{bgcolor:"DarkBlue", color:"OldLace","&:hover":{bgcolor:"CadetBlue"}}} label="Low price" size="small" />
                 </Box>
                 <Button
                   variant="contained"
@@ -231,9 +231,9 @@ export default function Home() {
                   Have empty seats? Share your ride and split the cost.
                 </Typography>
                  <Box sx={{ display: "flex", gap: 1, justifyContent: "center", flexWrap: "wrap", mb: 2, }}>
-                 <Chip sx={{bgcolor:"PaleVioletRed", color:"OldLace" ,"&:hover":{bgcolor:"Navy"}}} label="Students only" size="small" />
-                 <Chip sx={{bgcolor:"Orange", color:"OldLace","&:hover":{bgcolor:"Navy"}}} label="Live seats" size="small" />
-                 <Chip  sx={{bgcolor:"OrangeRed", color:"OldLace","&:hover":{bgcolor:"Navy"}}} label="Low price" size="small" />
+                 <Chip sx={{bgcolor:"DarkBlue", color:"OldLace" ,"&:hover":{bgcolor:"CadetBlue"}}} label="Students only" size="small" />
+                 <Chip sx={{bgcolor:"DarkBlue", color:"OldLace","&:hover":{bgcolor:"CadetBlue"}}} label="Live seats" size="small" />
+                 <Chip  sx={{bgcolor:"DarkBlue", color:"OldLace","&:hover":{bgcolor:"CadetBlue"}}} label="Low price" size="small" />
                 </Box>
                 <Button
                   variant="contained"

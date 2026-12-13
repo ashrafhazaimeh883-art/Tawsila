@@ -1,50 +1,4 @@
-//  import { Paper, Container, Typography, Divider, TextField, Box, Button, Avatar,} from "@mui/material";
-// import { useState } from "react";
-// import { useNavigate } from "react-router-dom";
-// import { useAuth } from "../Hooks/useAuth";
-// import Header from "../components/layout/Header";
-// import PersonAddAltIcon from '@mui/icons-material/PersonAddAlt';
 
-//  export default function Register(){
-//     const [FromData,setFromData] =useState({
-//         name:"",
-//         email:"",
-//         password:"",
-//         confirmPassword:""
-//     })
-//     console.log(FromData)
-
-//     const {register} =useAuth();
-//     const handleSubmit=() =>{
-//         register(FromData)
-//     }
-
-
-//     const navigate =useNavigate()
-//     return <>
-//     <Header />
-//     <Container sx={{my:"auto",marginTop:5}}>
-//         <Paper sx={{bgcolor:"Black" }}>
-//         <Typography sx={{color:"white"}} variant="h3">
-//            <Avatar sx={{bgcolor:"green"}}><PersonAddAltIcon /></Avatar> Create Your Account
-//         </Typography>
-//         <Typography sx={{color:"white"}}>Get ready for your trip</Typography>
-//         <Box sx={{display:"flex", flexDirection:"column", gap:2, padding:3}}>
-//         <TextField sx={{bgcolor:"white"}}  label="Name" required onChange={(e) => setFromData({...FromData,name:e.target.value})} placeholder="please enter your name"/>
-//         <TextField sx={{bgcolor:"white"}}  label="Enter Your Emial" required type="email" onChange={(e) => setFromData({...FromData,email:e.target.value})} placeholder="you@example.com"/>
-//         <TextField sx={{bgcolor:"white"}} label="Enter Your Password" required type="password" onChange={(e) => setFromData({...FromData,password:e.target.value})} placeholder="enter your password"/>
-//         <TextField sx={{bgcolor:"white"}}  label="Enter Your Confirm Password" required type="password" onChange={(e) => setFromData({...FromData,confirmPassword:e.target.value})} placeholder="confirm your password"/>
-//         <Button sx={{bgcolor:"green"}} variant="contained" onClick={handleSubmit}>Create</Button>
-//         <Divider>you have account</Divider>
-//         <Button variant="outlined" onClick={() => navigate("/Login")}>Login</Button>
-//         </Box>
-//         </Paper>
-//     </Container>
-    
-    
-    
-//     </>
-// }
 
 
 import {
@@ -101,23 +55,23 @@ export default function Register() {
               borderRadius: 4,
               border: "1px solid #e2e8f0",
               boxShadow: "0 15px 45px rgba(0,0,0,0.07)"
-            }}
-          >
+            }}>
+          
 
             <Box
               display="flex"
               flexDirection="column"
               alignItems="center"
-              mb={3}
-            >
+              mb={3}>
+            
               <Avatar
                 sx={{
                   width: 65,
                   height: 65,
                   bgcolor: "#4f46e5",
                   mb: 2
-                }}
-              >
+                }}>
+              
                 <PersonAddAltIcon sx={{ fontSize: 35 }} />
               </Avatar>
 
@@ -125,16 +79,15 @@ export default function Register() {
                 variant="h4"
                 fontWeight="bold"
                 color="#1e293b"
-                textAlign="center"
-              >
+                textAlign="center">
                 Create Your Account
               </Typography>
 
               <Typography
                 color="text.secondary"
                 textAlign="center"
-                mt={1}
-              >
+                mt={1}>
+              
                 Get ready for your next trip!
               </Typography>
             </Box>
@@ -158,8 +111,8 @@ export default function Register() {
                     ...FromData,
                     name: e.target.value
                   })
-                }
-              />
+                }/>
+              
 
               <TextField
                 label="Email Address"
@@ -173,8 +126,8 @@ export default function Register() {
                     ...FromData,
                     email: e.target.value
                   })
-                }
-              />
+                }/>
+              
 
               <TextField
                 label="Password"
@@ -188,8 +141,8 @@ export default function Register() {
                     ...FromData,
                     password: e.target.value
                   })
-                }
-              />
+                }/>
+              
 
               <TextField
                 label="Confirm Password"
@@ -203,8 +156,8 @@ export default function Register() {
                     ...FromData,
                     confirmPassword: e.target.value
                   })
-                }
-              />
+                }/>
+              
 
               <Button
                 variant="contained"
@@ -223,8 +176,7 @@ export default function Register() {
                     background: "linear-gradient(90deg, #4338ca, #4f46e5)",
                     boxShadow: "0 5px 15px rgba(79,70,229,0.25)"
                   }
-                }}
-              >
+                }}>
                 Create Account
               </Button>
 

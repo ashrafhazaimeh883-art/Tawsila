@@ -6,8 +6,7 @@ import {
   TableBody,TableCell,TableContainer,TableHead,
 } from "@mui/material";
 import toast from "react-hot-toast";
-import { FallingLeaves } from "falling-leaves/react";
-
+ 
 
 export default function DisplayTrips() {
   const [trips, setTrips] = useState([]);
@@ -56,8 +55,7 @@ export default function DisplayTrips() {
   };
 
   return <>
-                 <FallingLeaves fullScreen shapes={["maple"]}/>
-
+ 
     <Box sx={{ p: 2, maxWidth: 1000, mx: "auto" }}>
       <Typography variant="h4" sx={{ textAlign: "center", mb: 3 }}>
         Manage Trips
