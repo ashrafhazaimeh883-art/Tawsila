@@ -17,14 +17,12 @@ export default function AdminDashboard() {
   ];
 
   return <>
-     <Box dir="rtl"  sx={{ p: { xs: 2, md: 3 } ,height:"100%",bgcolor:""}}>
-      <Typography variant="h5" sx={{ fontWeight: 700, mb: 0.5 }}>
+     <Box dir="rtl"  sx={{ p: { xs: 2, md: 3 } ,height:"100%",
+     bgcolor: "#f1f5f9",  }}>
+      <Typography variant="h5" sx={{ fontWeight: 700, mb: 0.5,color:"Black" }}>
        Admin Panel Control Unit
       </Typography>
-      <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
-        ملخص سريع لحالة المنصة والوصول المباشر لأقسام الإدارة
-      </Typography>
-
+     
        
       <Box
         sx={{

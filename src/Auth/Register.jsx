@@ -15,8 +15,7 @@ import {
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../Hooks/useAuth";
-import Header from "../components/layout/Header";
-import PersonAddAltIcon from "@mui/icons-material/PersonAddAlt";
+ import PersonAddAltIcon from "@mui/icons-material/PersonAddAlt";
 
 export default function Register() {
   const [FromData, setFromData] = useState({
@@ -35,7 +34,7 @@ export default function Register() {
 
   return (
     <>
-      <Header />
+    
 
       <Box
         sx={{

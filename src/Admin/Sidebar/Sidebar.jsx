@@ -102,6 +102,7 @@ export default function Sidebar({ Open, onclick }) {
         color: "FireBrick",
         transition: "width 0.25s ease",
         overflowX: "hidden",
+          
       }}
     >
       {/* زر الفتح والإغلاق */}

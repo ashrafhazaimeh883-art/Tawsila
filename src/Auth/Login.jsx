@@ -1,4 +1,3 @@
-// 
 
 
 import {
@@ -15,8 +14,7 @@ import {
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../Hooks/useAuth";
-import Header from "../components/layout/Header";
-import LockIcon from "@mui/icons-material/Lock";
+ import LockIcon from "@mui/icons-material/Lock";
 
 export default function Login() {
   const navigate = useNavigate();
@@ -34,7 +32,7 @@ export default function Login() {
 
   return (
     <>
-      <Header />
+      
 
       <Box
         sx={{

@@ -1,5 +1,5 @@
 
-import { Box, Button, Container, Grid, Paper, TextField, Typography,Chip } from "@mui/material";
+import { Box, Button, Container, Grid, Paper, TextField, Typography, Chip } from "@mui/material";
 import Header from "../components/layout/Header";
 import Footer from "../components/layout/Footer";
 import { useNavigate } from "react-router-dom";
@@ -113,7 +113,7 @@ export default function Home() {
       </Box>
 
       {/* Action Cards Section */}
-      <Box sx={{ bgcolor: "White", py: { xs: 4, md: 6 } }}>
+      <Box sx={{ bgcolor: "White", pt: { xs: 4, md: 6 }, pb: { xs: 8, md: 12 } }}>
         <Container maxWidth="lg">
           <Box sx={{ textAlign: "center", mb: 4 }}>
             <Typography
@@ -168,10 +168,10 @@ export default function Home() {
                 >
                   Looking for a ride? Find students heading to your campus and save money.
                 </Typography>
-                <Box sx={{ display: "flex", gap: 1, justifyContent: "center", flexWrap: "wrap", mb: 2, }}>
-                 <Chip sx={{bgcolor:"DarkBlue", color:"OldLace" ,"&:hover":{bgcolor:"CadetBlue"}}} label="Students only" size="small" />
-                 <Chip sx={{bgcolor:"DarkBlue", color:"OldLace","&:hover":{bgcolor:"CadetBlue"}}} label="Live seats" size="small" />
-                 <Chip  sx={{bgcolor:"DarkBlue", color:"OldLace","&:hover":{bgcolor:"CadetBlue"}}} label="Low price" size="small" />
+                <Box sx={{ display: "flex", gap: 1, justifyContent: "center", flexWrap: "wrap", mb: 2 }}>
+                  <Chip sx={{ bgcolor: "DarkBlue", color: "OldLace", "&:hover": { bgcolor: "CadetBlue" } }} label="Students only" size="small" />
+                  <Chip sx={{ bgcolor: "DarkBlue", color: "OldLace", "&:hover": { bgcolor: "CadetBlue" } }} label="Live seats" size="small" />
+                  <Chip sx={{ bgcolor: "DarkBlue", color: "OldLace", "&:hover": { bgcolor: "CadetBlue" } }} label="Low price" size="small" />
                 </Box>
                 <Button
                   variant="contained"
@@ -186,8 +186,8 @@ export default function Home() {
                       transform: "scale(1.04)",
                     },
                   }}
-                  onClick={() => navigate("/find-trip")}>
-                
+                  onClick={() => navigate("/find-trip")}
+                >
                   Search for Ride
                 </Button>
               </Paper>
@@ -206,8 +206,8 @@ export default function Home() {
                   alignItems: "center",
                   textAlign: "center",
                   justifyContent: "space-between",
-                 }} >
-             
+                }}
+              >
                 <Box
                   component="img"
                   src="../../Tawsila.jpeg"
@@ -230,10 +230,10 @@ export default function Home() {
                 >
                   Have empty seats? Share your ride and split the cost.
                 </Typography>
-                 <Box sx={{ display: "flex", gap: 1, justifyContent: "center", flexWrap: "wrap", mb: 2, }}>
-                 <Chip sx={{bgcolor:"DarkBlue", color:"OldLace" ,"&:hover":{bgcolor:"CadetBlue"}}} label="Students only" size="small" />
-                 <Chip sx={{bgcolor:"DarkBlue", color:"OldLace","&:hover":{bgcolor:"CadetBlue"}}} label="Live seats" size="small" />
-                 <Chip  sx={{bgcolor:"DarkBlue", color:"OldLace","&:hover":{bgcolor:"CadetBlue"}}} label="Low price" size="small" />
+                <Box sx={{ display: "flex", gap: 1, justifyContent: "center", flexWrap: "wrap", mb: 2 }}>
+                  <Chip sx={{ bgcolor: "DarkBlue", color: "OldLace", "&:hover": { bgcolor: "CadetBlue" } }} label="Students only" size="small" />
+                  <Chip sx={{ bgcolor: "DarkBlue", color: "OldLace", "&:hover": { bgcolor: "CadetBlue" } }} label="Live seats" size="small" />
+                  <Chip sx={{ bgcolor: "DarkBlue", color: "OldLace", "&:hover": { bgcolor: "CadetBlue" } }} label="Low price" size="small" />
                 </Box>
                 <Button
                   variant="contained"
@@ -246,11 +246,10 @@ export default function Home() {
                     "&:hover": {
                       bgcolor: "Navy",
                       transform: "scale(1.04)",
-                    
                     },
                   }}
-                  onClick={() => navigate("/create-trip")}>
-                
+                  onClick={() => navigate("/create-trip")}
+                >
                   Create a trip
                 </Button>
               </Paper>

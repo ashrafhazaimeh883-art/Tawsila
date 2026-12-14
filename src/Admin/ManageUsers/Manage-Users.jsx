@@ -28,10 +28,11 @@ export default function ManageUsers() {
     <Box
       sx={{
         p: { xs: 2, sm: 4 },
-        bgcolor: "",
-        minHeight: "100vh",
+      
         flexGrow: 1,
         minWidth: 0,
+         bgcolor: "#f1f5f9",
+          minHeight: "100vh" 
       }}
     >
  
@@ -51,7 +52,7 @@ export default function ManageUsers() {
           variant="h4"
           sx={{
             fontWeight: 600,
-            color: "Gold",
+            color: "Black",
             fontSize: { xs: "1.5rem", sm: "2.125rem" },
           }}>
         
