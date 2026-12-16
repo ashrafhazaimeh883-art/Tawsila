@@ -175,7 +175,7 @@ import {
   TableHead,
 } from "@mui/material";
 import toast from "react-hot-toast";
-
+import DirectionsCarIcon from '@mui/icons-material/DirectionsCar';
 function loadTripsFromStorage() {
   try {
     const saved = JSON.parse(localStorage.getItem("trips"));
@@ -232,7 +232,7 @@ export default function DisplayTrips() {
     <>
       <Box sx={{ p: 2,  bgcolor: "#f1f5f9", minHeight: "100vh" ,mx: "auto" }}>
         <Typography variant="h4" sx={{ textAlign: "center",color:"Black", mb: 3 }}>
-          Manage Trips
+          <DirectionsCarIcon color="primary" sx={{ fontSize: { xs: 26, sm: 32 } }}/> Manage Trips
         </Typography>
 
         {trips.length === 0 ? (
